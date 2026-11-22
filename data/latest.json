@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21T04:23:21.184884",
+  "updated": "2026-11-22T03:19:25.900696",
   "stocks": [
     {
       "code": "601138",
@@ -22,7 +22,11 @@
   ],
   "news": {
     "36氪汽车": [],
-    "虎嗅汽车": [],
+    "虎嗅汽车": [
+      {
+        "error": "HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+      }
+    ],
     "Automotive News": []
   },
   "books": []
