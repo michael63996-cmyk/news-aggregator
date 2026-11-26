@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T07:14:50.752319",
+  "updated": "2026-11-26T05:14:48.439101",
   "stocks": [
     {
       "code": "601138",
@@ -10,7 +10,7 @@
     {
       "code": "601727",
       "name": "601727",
-      "error": "HTTPSConnectionPool(host='push2delay.eastmoney.com', port=443): Read timed out. (read timeout=10)",
+      "error": "'NoneType' object has no attribute 'get'",
       "market": "A股"
     },
     {
